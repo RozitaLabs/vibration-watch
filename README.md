@@ -33,4 +33,4 @@ The C++ process updates the mean and population variance in constant memory usin
 
 Speed or load changes can trigger alerts. Flat baselines are rejected. Validate on labeled equipment data before operational use. This tool does not diagnose mechanical faults or control equipment.
 
-AI-assisted portfolio demonstration with simulated signals. No client records are included.
+This demonstration uses simulated signals. No client records are included.
